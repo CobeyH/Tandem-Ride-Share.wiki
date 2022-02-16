@@ -1,6 +1,6 @@
-Welcome to the SENG-480A wiki!
+# Welcome to the SENG-480A wiki!
 
-Here you can find
+### Here you can find
 * Our [Roadmap](https://github.com/CobeyH/SENG-480A/milestones)
 * [Screenshots](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) of Medium Fidelity Prototype
 * How to [contribute](https://github.com/CobeyH/SENG-480A/wiki/Contribution-Documentation)
