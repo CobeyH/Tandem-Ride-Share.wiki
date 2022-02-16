@@ -21,4 +21,4 @@ Carter loves to be outdoors and loves to try new activities. Carter is always ou
 
 
 ### Scenario for MVP
-Erin and Carter met on campus when Erin saw the surfing sticker on Carter's laptop in the Library. They quickly because friends after bonding over their love of outdoor activities. Erin suggested that Carter should join her friends and her that weekend for a surf trip in Tofino. Erin creates a ride on TANDM for the weekend trip. Erin texts Carter a link to join her weekend surfing group on TANDM. Carter follows the link and makes a TANDM account. He then joins the group and becomes the driver for the trip.
+Erin and Carter met on campus when Erin saw the surfing sticker on Carter's laptop in the Library. They quickly because friends after bonding over their love of outdoor activities. Erin suggested that Carter should join her friends and her that weekend for a surf trip in Tofino. Erin creates a ride on Tandem for the weekend trip. Erin texts Carter a link to join her weekend surfing group on Tandem. Carter follows the link and makes a Tandem account. He then joins the group and becomes the driver for the trip.
