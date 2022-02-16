@@ -7,7 +7,7 @@
 **Occupation**: Student\
 **Vehicle Status**: Not currently a car owner
 
-Erin loves to surf and she has a group of friends that also love to surf. Erin and her friends are users of TANDEM and created a group for their weekend trips up to Tofino. She likes to go up to Tofino most weekends and loves to take friends surfing for their birthdays. Erin owns two surf boards and a couple wet suits. Erin is the best road trip buddy because she always buys snacks for the trip.
+Erin loves to surf and she has a group of friends that also love to surf. Erin and her friends are users of Tandem and created a group for their weekend trips up to Tofino. She likes to go up to Tofino most weekends and loves to take friends surfing for their birthdays. Erin owns two surf boards and a couple wet suits. Erin is the best road trip buddy because she always buys snacks for the trip.
 
 ### Carter
 **(he/him)**\
