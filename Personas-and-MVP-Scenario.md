@@ -21,5 +21,4 @@ Carter loves to be outdoors and loves to try new activities. Carter is always ou
 
 
 ### Scenario for MVP
-
-
+Erin and Carter met on campus when Erin saw the surfing sticker on Carter's laptop in the Library. They quickly because friends after bonding over their love of outdoor activities. Erin suggested that Carter should join her friends and her that weekend for a surf trip in Tofino. Erin texts Carter a link to join her weekend surfing group on TANDM
