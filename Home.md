@@ -1,4 +1,4 @@
-# Welcome to the SENG-480A wiki!
+# Welcome to the TANDM wiki!
 
 ### Here you can find
 * Our [Roadmap](https://github.com/CobeyH/SENG-480A/milestones)
