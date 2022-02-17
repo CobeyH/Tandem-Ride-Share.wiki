@@ -18,3 +18,11 @@ Some important positive were also identified. It is a fun social experience to c
 Some features people would like to see include who is available to drive on a given day, who is driving, where they're driving, and when they're driving. Also where to pick people up, who to pick up first and how to optimize this route. Keeping some kind of record to track how the driving has been balanced and if people are contributing equally (either in also driving or in monetary contribution). Finally, a feature for selecting a designated driver for a night out was also mentioned as a desired feature.
 
 People said that they would pay for this app, but not very much money. Either 3.99 once or 1.49 a month if the features implemented were really solving all their pains.
+
+### Cobey's Findings
+It seems that many people are casually organizing commuting, but there is no structure and it's very circumstance based. From the people I talked to, most of them plan carpooling when they happen to see each other in person or just go by themselves and hope to see friends at their destination.
+
+The main pain-point for carpooling is the organization between passengers and drivers. The passengers feel guilty asking a driver for a free ride so the drivers (even those who are more than happy to give a friend a ride) often don't know that other people are trying to complete the same journey as them. It's also difficult to plan the exact duration of a trip such as planning to be on the ski hill for 5 hours before returning.
+
+The passengers' main concerns were about safety, since they don't want to get in a car with a complete stranger and feeling a burden of guilt over not contributing for a ride.
+
