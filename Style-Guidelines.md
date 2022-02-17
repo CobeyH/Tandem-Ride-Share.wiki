@@ -47,6 +47,20 @@ Hex: 808080
 **Black and White**
 True black and white can be used. Black is used for text. White is used for backgrounds and text on blue background darker that light blue.
 
+### Buttons
 
+Use rounded edged buttons.
 
+### Logo
+
+Derived from the text TANDM, modelled to look like a tandem bike.
+
+White Logo\
+<img src="https://user-images.githubusercontent.com/74685702/154406754-cb1ae7e8-ad5d-4180-927f-63192c1927c9.png" alt="Logo_White" width="200"/>
+
+Black Logo\
+<img src="https://user-images.githubusercontent.com/74685702/154406757-e5c1a977-4147-402d-8395-be6d801aa06b.png" alt="Logo_Black" width="200"/>
+
+Blue Logo\
+<img src="https://user-images.githubusercontent.com/74685702/154406752-4831516b-0017-4dda-9b30-cbeae2a7b886.png" alt="Logo_Black" width="200"/>
 
