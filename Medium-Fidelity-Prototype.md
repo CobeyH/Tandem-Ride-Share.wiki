@@ -1,1 +1,1 @@
-Here you can find screen shots of the MFP.
+The medium fidelity prototype was built on the basis of the [personas and the scenarios](https://github.com/CobeyH/SENG-480A/wiki/) outlined in the wiki.
