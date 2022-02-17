@@ -5,4 +5,5 @@
 * How to [contribute](https://github.com/CobeyH/SENG-480A/wiki/Contribution-Documentation)
 * [Personas and MVP Scenario](https://github.com/CobeyH/SENG-480A/wiki/Personas-and-MVP-Scenario)
 * [Screenshots](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) of Medium Fidelity Prototype
+* [Style Guidelines]()
 * [Market Research](https://github.com/CobeyH/SENG-480A/wiki/Market-Research)
