@@ -34,7 +34,18 @@ Hex: E3EDf5
 RBG: 61, 104, 144\
 Hex: 3D6890
 
+**Light Grey** - Empty cells of a form\
+![Screen Shot 2022-02-16 at 8 33 32 PM](https://user-images.githubusercontent.com/74685702/154406143-2a79ba8a-f58d-4d09-8efd-6e9cc9b76767.png)\
+RGB: 200, 200, 200\
+Hex: C8C8C8
 
+**Medium Grey** - Settings and profile icons\
+![Screen Shot 2022-02-16 at 8 38 16 PM](https://user-images.githubusercontent.com/74685702/154406395-5a9029b8-9c9f-4908-996e-f9de0c3c4cad.png)\
+RGB: 128, 128, 128\
+Hex: 808080
+
+**Black and White**
+True black and white can be used. Black is used for text. White is used for backgrounds and text on blue background darker that light blue.
 
 
 
