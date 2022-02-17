@@ -1,0 +1,1 @@
+Here you will find style guidelines for the Tandem application.
