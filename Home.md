@@ -1,4 +1,4 @@
-# Welcome to the TANDM wiki!
+# Welcome to the Tandem wiki!
 
 ### Here you can find
 * Our [Roadmap](https://github.com/CobeyH/SENG-480A/milestones)
