@@ -35,7 +35,7 @@ RBG: 61, 104, 144\
 Hex: 3D6890
 
 **Light Grey** - Empty cells of a form\
-![Screen Shot 2022-02-16 at 8 33 32 PM](https://user-images.githubusercontent.com/74685702/154406143-2a79ba8a-f58d-4d09-8efd-6e9cc9b76767.png)\
+![Screen Shot 2022-02-17 at 7 52 11 PM](https://user-images.githubusercontent.com/74685702/154614361-664cfd3b-8419-4460-80aa-27885016a4a4.png)\
 RGB: 200, 200, 200\
 Hex: C8C8C8
 
