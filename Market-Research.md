@@ -26,3 +26,9 @@ The main pain-point for carpooling is the organization between passengers and dr
 
 The passengers' main concerns were about safety, since they don't want to get in a car with a complete stranger and feeling a burden of guilt over not contributing for a ride.
 
+### Doug's Findings
+People without cars reported feeling uncomfortable asking for rides, and declined invitations to events outside of transit range because of this. They also mentioned being discouraged at having to bus or walk to a meetup location and then drive to an event. A passenger noted that if they had a car, they would want to be able to offer rides to people because of their experience having needed rides.
+
+The lack of accessibility to nature for hiking or other activities with transit, especially when bringing a bike or kayak, was mentioned as a high pain point.
+
+It was also stated by one respondent that if the only benefit was organizing a ride amongst friends, they would not pay for that. They were also aware of some community organizations that organized rides for events but had never participated because of the pandemic and the effort involved in contacting and joining an event.
