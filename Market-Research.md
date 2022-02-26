@@ -32,3 +32,10 @@ People without cars reported feeling uncomfortable asking for rides, and decline
 The lack of accessibility to nature for hiking or other activities with transit, especially when bringing a bike or kayak, was mentioned as a high pain point.
 
 It was also stated by one respondent that if the only benefit was organizing a ride amongst friends, they would not pay for that. They were also aware of some community organizations that organized rides for events but had never participated because of the pandemic and the effort involved in contacting and joining an event.
+
+### Jae's Findings
+Some drivers that I have talked to who own vehicles were willing to carpool, especially when they are travelling longer distance (e.g. drive up to Nanaimo), as long as they get some rewards, like gas money, food or coffee from the passengers. Their main pain points were it is often awkward to ask passengers to "contribute". And often organizing over chatroom takes too much time, since there is a lot of back-and-forth texting. And it is hard to find necessary information over previous chats (e.g. who's being picked up where). 
+
+Interstingly, most drivers' concern was not just safety but also cleanness of the car after carpooling. 
+
+One feature suggestion was a donation system after a ride is complete (just like free tax return softwares asking for donation at the end of tax return process). It seems like people are willing to donate a small amount of money when the ride was smooth & they got the contributions from the passengers.
