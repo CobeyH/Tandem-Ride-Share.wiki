@@ -25,3 +25,9 @@
 ## Jae
 * Registration UI
 * Styling
+
+## Whole Team
+* Personas
+* Creating scenarios
+* Presentation slides
+* Bug fixing and styling components
