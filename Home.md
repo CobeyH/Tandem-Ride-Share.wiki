@@ -10,3 +10,4 @@
 * [Screenshots](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) of Medium Fidelity Prototype
 * [Style Guidelines](https://github.com/CobeyH/SENG-480A/wiki/Style-Guidelines)
 * [Market Research](https://github.com/CobeyH/SENG-480A/wiki/Market-Research)
+* [Team Contributions](https://github.com/CobeyH/SENG-480A/wiki/Team-Contributions)
