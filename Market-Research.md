@@ -48,3 +48,15 @@ One feature suggestion was a donation system after a ride is complete (just like
 Several concerns were raised with a subscription model that everybody has to pay. First, it doesn't allow for organizations to pay the entirety of the cost to run a group (such as a UVic club or a Tofino surf shop). Also, the ownership is put in question when everybody pays equally. For example, who gets to decide which people are accepted to the group? At this point, these questions aren't answered.
 
 Somebody purposed an interesting idea of slightly increasing the subscription price and allowing paying users to "sponsor" a new user so they don't have to pay.
+
+### Marcus' Findings
+Concerns with having one person always being responsible for paying the entirety of the server cost. The server boosting idea is popular.
+
+### Doug's Finding
+Didn't find much interest in extra features like push notifications, however there was interest in a custom theme for a price.
+
+### Jae
+Found people who would be willing to pay for the product. People suggested using donations after successful ride completions. 
+
+### Samantha
+People were willing to pay for a subscription if the cost was cheap enough (around $1.50). Thought premium features were helpful but doesn't think that traffic was a valuable addition.
