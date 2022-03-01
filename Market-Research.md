@@ -1,5 +1,7 @@
 # Market Research
 
+## Concept Research
+
 ### Marcus' Findings
 There exist plenty of chats where people are looking for rides (those requesting normally don't have cars). 
 
@@ -39,3 +41,7 @@ Some drivers that I have talked to who own vehicles were willing to carpool, esp
 Interstingly, most drivers' concern was not just safety but also cleanness of the car after carpooling. 
 
 One feature suggestion was a donation system after a ride is complete (just like free tax return softwares asking for donation at the end of tax return process). It seems like people are willing to donate a small amount of money when the ride was smooth & they got the contributions from the passengers.
+
+## Monetization Scheme Research
+
+### Cobey's Findings
