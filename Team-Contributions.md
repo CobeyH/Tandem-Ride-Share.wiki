@@ -31,3 +31,10 @@
 * Creating scenarios
 * Presentation slides
 * Bug fixing and styling components
+
+# Milestone 2
+
+## Marcus
+
+* Chat Implementation
+* Readme updates
