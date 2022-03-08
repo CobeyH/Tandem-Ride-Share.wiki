@@ -1,5 +1,5 @@
 Here you will find how to contribute to this project.
-Tandm uses standard contribution procedures for open source projects. If you would like to contribute, follow these steps:
+Tandem uses standard contribution procedures for open source projects. If you would like to contribute, follow these steps:
 - Fork this repository
 - Create a new branch for your feature/bug fix
 - Edit the code locally
