@@ -58,7 +58,7 @@
 * Complete ride
 * License Information
 
-# Samantha
+## Samantha
 * Marketing documentation
 * Product page Mockups / implementation
 
@@ -66,3 +66,9 @@
 * Pickup point routing / UX
 * MapQuest API integration
 * Join group preview without login
+
+## Whole Team
+* Personas and scenario
+* Interviews with users
+* Presentation slides
+* Bug fixing and styling components
