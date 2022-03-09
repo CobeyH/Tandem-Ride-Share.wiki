@@ -56,3 +56,9 @@
 ![Carter_GroupList](https://user-images.githubusercontent.com/74685702/154403814-75932766-0035-4ec5-9037-636f020afe18.png)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Group List After Adding New Group
+
+
+## Product page Mockup
+
+![ProductPage](https://user-images.githubusercontent.com/74685702/157554821-c23ae229-9ecf-446d-83dc-4b74ff888b92.png)
+
