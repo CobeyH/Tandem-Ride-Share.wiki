@@ -1,3 +1,3 @@
-We have chosen GPL-3.0 as our license. It is one of the most popular license for open source projects. It permits the usage the source code for non-monetary reasons, and requires people to use the same license if they want to re-distribute the project.
+Initially we considered MIT and GPL-3.0 as our options. They are both popular licenses for open source projects, but after consideration, we have decided to choose GPL-3.0 as our license. One of the major difference between MIT and GPL-3.0 is that GPL forces more responsibility to re-distribution of the project. Most of the time, modification must be must be released under the same license when distributing the licensed material. Also, the changes made to the licensed material must be documented. We thought this fits our purpose, as it provides stronger copyright.
 
 [Documentation of GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
