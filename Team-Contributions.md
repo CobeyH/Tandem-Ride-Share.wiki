@@ -38,3 +38,16 @@
 
 * Chat Implementation
 * Readme updates
+
+## Cobey
+* Public Group Search
+* Firebase local emulators
+* Adding vehicles to user profiles
+* Car selection when creating rides
+* Gas calculator
+* Group members list
+* Chat styling
+* Premium group implementation (group limits and upgrading plan)
+* Initial pickup points without routing
+* Product page implementation
+* Styling Overhaul
