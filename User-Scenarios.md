@@ -9,6 +9,7 @@ The user now wants to create a ride from their home to Tofino on March 15th, lea
 ### Preparation
 None
 
-### Scenario 3: The user now wants to join a ride created by a friend. The friend has sent them a link to a group that contains a ride for the Langford bowling alley. They are joining as a passenger, but they want to communicate they are making sandwiches for the trip. They want to ask the group if anybody has any specific allergies so they can plan their sandwich making.
+### Scenario 3: Joining a ride/ chat
+The user now wants to join a ride created by a friend. The friend has sent them a link to a group that contains a ride for the Langford bowling alley. They are joining as a passenger, but they want to communicate they are making sandwiches for the trip. They want to ask the group if anybody has any specific allergies so they can plan their sandwich making.
 ### Preparation
 Create a group with a ride to Tofino bowling alley. Generate a share-link for the group and give it to the user. Text the user back on the app when they ask for allergies.
