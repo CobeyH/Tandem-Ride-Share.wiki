@@ -55,6 +55,8 @@
 ## Jae
 * Bug/Style fixes
 * Ride start/end times
+* Chat Styling
+* License Information
 
 # Samantha
 * Marketing documentation
