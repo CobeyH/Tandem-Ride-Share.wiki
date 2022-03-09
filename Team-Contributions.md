@@ -55,6 +55,7 @@
 ## Jae
 * Bug/Style fixes
 * Ride start/end times
+* Complete ride
 * License Information
 
 # Samantha
