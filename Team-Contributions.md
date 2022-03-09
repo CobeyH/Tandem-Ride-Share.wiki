@@ -51,3 +51,14 @@
 * Initial pickup points without routing
 * Product page implementation
 * Styling Overhaul
+
+## Jae
+* Bug/Style fixes
+* Ride start/end times
+
+# Samantha
+* Marketing documentation
+* Product page Mockups / implementation
+
+## Doug
+* Pickup point routing / UX
