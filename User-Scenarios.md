@@ -1,5 +1,4 @@
 ## Scenario 1: Group Creation/ Joining
-### Task
 A new user signs up for an account and wants to create a new group to share with their friends. They also want to look for a group that organizes rides to Tofino.
 ### Preparation
 Create a public group with a name "Tofino Surfing" that the user can find in the public group search.
