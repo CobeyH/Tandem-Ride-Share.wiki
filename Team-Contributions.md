@@ -62,3 +62,5 @@
 
 ## Doug
 * Pickup point routing / UX
+* MapQuest API integration
+* Join group preview without login
