@@ -26,5 +26,5 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 
 ### Jae Feedback
 - When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride? (fixed)
-- Current chat/user list button is not clear that it is a chat button. Maybe a different Icon?
+- Current chat/user list button is not clear that it is a chat button. Maybe a different Icon? (fixed)
 - Drag and drop for destination felt a bit awkward since you have to zoom out/zoom in a lot if you're going outside of the city. It would be nice to have search bar like google maps
