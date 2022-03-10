@@ -15,13 +15,12 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 
 ### User Feedback
 - Didn't figure out how to select point from current location
-- It isn't clear how to add a point
 - Would like to be able to move their point in case they misclick
 
 - It isn't clear what "private group means"
 - It isn't clear how you return to the group list page from the group page. Breadcrumbs aren't obviously clickable
-- Confirm button should go blue when it's clickable
-- Not sure why they cannot delete rides they aren't part of
+- Confirm button should go blue when it's clickable when creating a car
+- Not sure why they cannot delete rides they aren't part of. Mostly a marketing issue of not understanding groups.
 - Chat should auto-scroll when a new message is sent.
 - Didn't know that chat existed
 
