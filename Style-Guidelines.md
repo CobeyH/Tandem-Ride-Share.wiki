@@ -56,11 +56,14 @@ Use rounded edged buttons.
 Derived from the text TANDM, modelled to look like a tandem bike.
 
 White Logo\
-<img src="https://user-images.githubusercontent.com/74685702/154406754-cb1ae7e8-ad5d-4180-927f-63192c1927c9.png" alt="Logo_White" width="200"/>
+![logo_white](https://user-images.githubusercontent.com/74685702/157760093-1cde8e2b-c54b-4bd3-bf93-753e1e56e744.svg)
 
 Black Logo\
-<img src="https://user-images.githubusercontent.com/74685702/154406757-e5c1a977-4147-402d-8395-be6d801aa06b.png" alt="Logo_Black" width="200"/>
+![logo_black](https://user-images.githubusercontent.com/74685702/157760117-b0fdecb9-7325-4d2c-9b28-244936665bb8.svg)
 
-Blue Logo\
-<img src="https://user-images.githubusercontent.com/74685702/154406752-4831516b-0017-4dda-9b30-cbeae2a7b886.png" alt="Logo_Black" width="200"/>
+Main Blue Logo\
+![logo_mainBlue](https://user-images.githubusercontent.com/74685702/157760137-27658528-f365-47fd-be77-96c6c57e54cb.svg)
+
+Dark Blue Logo\
+![logo_darkBlue](https://user-images.githubusercontent.com/74685702/157760168-f23007e1-6894-4216-b099-033e1686719b.svg)
 
