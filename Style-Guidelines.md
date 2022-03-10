@@ -69,8 +69,6 @@ Uses:
 RBG: \
 Hex: DAFFED\
 Uses: 
-  green: "#ADFC92",
-  medGreen: "#8CDD70",
 
 **Mint**\
 ![Screen Shot 2022-03-10 at 2 07 36 PM](https://user-images.githubusercontent.com/74685702/157762888-8918b363-a610-49e5-8cab-96248ca09e14.png)\
