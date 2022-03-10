@@ -17,3 +17,8 @@ User feedback
 - Didn't figure out how to select point from current location
 - It isn't clear how to add a point
 - Would like to be able to move their point in case they misclick
+
+### Jae
+- When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride?
+- Current chat/user list button is not clear that it is a chat button. Maybe a different Icon?
+- drag and drop for destination felt a bit awkward since you have to zoom out/zoom in a lot if you're going outside of the city. It would be nice to have search bar like google maps
