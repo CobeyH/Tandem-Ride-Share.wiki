@@ -82,7 +82,7 @@ RBG: 173, 252, 146\
 Hex: ADFC92\
 Uses: Accent colour for icons and text on light backgrounds
 
-**Medium Green**
+**Medium Green**\
 ![Screen Shot 2022-03-10 at 2 10 28 PM](https://user-images.githubusercontent.com/74685702/157763322-96aa2fb8-96cd-4f25-a35e-8fffc1698121.png)\
 RGB: 140, 221, 112\
 Hex: 8CDD70\
