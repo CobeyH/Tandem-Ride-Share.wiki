@@ -13,10 +13,17 @@ The user now wants to join a ride created by a friend. The friend has sent them 
 ### Preparation
 Create a group with a ride to Langford bowling alley. Generate a share-link for the group and give it to the user. Text the user back on the app when they ask for allergies.
 
-## User feedback
+User Feedback
 - Didn't figure out how to select point from current location
 - It isn't clear how to add a point
 - Would like to be able to move their point in case they misclick
+
+- It isn't clear what "private group means"
+- It isn't clear how you return to the group list page from the group page. Breadcrumbs aren't obviously clickable
+- Confirm button should go blue when it's clickable
+- Not sure why they cannot delete rides they aren't part of
+- Chat should auto-scroll when a new message is sent.
+- Didn't know that chat existed
 
 ### Jae
 - When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride?
