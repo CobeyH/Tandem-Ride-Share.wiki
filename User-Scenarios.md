@@ -13,7 +13,7 @@ The user now wants to join a ride created by a friend. The friend has sent them 
 ### Preparation
 Create a group with a ride to Langford bowling alley. Generate a share-link for the group and give it to the user. Text the user back on the app when they ask for allergies.
 
-### User Feedback
+### Cobey Feedback
 - Didn't figure out how to select point from current location
 - Would like to be able to move their point in case they misclick
 
@@ -24,7 +24,7 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - Chat should auto-scroll when a new message is sent.
 - Didn't know that chat existed
 
-### Jae
+### Jae Feedback
 - When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride?
 - Current chat/user list button is not clear that it is a chat button. Maybe a different Icon?
 - Drag and drop for destination felt a bit awkward since you have to zoom out/zoom in a lot if you're going outside of the city. It would be nice to have search bar like google maps
