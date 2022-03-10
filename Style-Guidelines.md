@@ -34,7 +34,7 @@ RGB: 119, 162, 202\
 Hex: 77A2CA\
 Uses: logos, banners
 
-**Medium Blue**
+**Medium Blue**\
 ![Screen Shot 2022-02-16 at 8 30 45 PM](https://user-images.githubusercontent.com/74685702/154405624-fd6d0e44-b77b-48c4-bcc0-71d4a65fd302.png)\
 RGB: 57, 117, 174\
 Hex: 3975AE\
@@ -46,8 +46,8 @@ RBG: 61, 104, 144\
 Hex: 3D6890\
 Uses: Text on buttons
 
-**Deep Blue**
-![Screen Shot 2022-03-10 at 1 59 56 PM](https://user-images.githubusercontent.com/74685702/157761940-e562b895-a0f8-4ad7-96dc-48a59a58365b.png)
+**Deep Blue**\
+![Screen Shot 2022-03-10 at 1 59 56 PM](https://user-images.githubusercontent.com/74685702/157761940-e562b895-a0f8-4ad7-96dc-48a59a58365b.png)\
 RBG: 8, 41, 70\
 Hex: 082946\
 Uses: Text on light backgrounds
