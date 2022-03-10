@@ -17,7 +17,7 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - Didn't figure out how to select point from current location
 - Would like to be able to move their point in case they misclick
 
-- It isn't clear what "private group means"
+- It isn't clear what "private group means" (fixed)
 - It isn't clear how you return to the group list page from the group page. Breadcrumbs aren't obviously clickable
 - Confirm button should go blue when it's clickable when creating a car
 - Not sure why they cannot delete rides they aren't part of. Mostly a marketing issue of not understanding groups.
@@ -25,6 +25,6 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - Didn't know that chat existed
 
 ### Jae Feedback
-- When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride?
+- When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride? (fixed)
 - Current chat/user list button is not clear that it is a chat button. Maybe a different Icon?
 - Drag and drop for destination felt a bit awkward since you have to zoom out/zoom in a lot if you're going outside of the city. It would be nice to have search bar like google maps
