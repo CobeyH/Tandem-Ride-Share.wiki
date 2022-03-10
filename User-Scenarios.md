@@ -19,7 +19,7 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 
 - It isn't clear what "private group means" (fixed)
 - It isn't clear how you return to the group list page from the group page. Breadcrumbs aren't obviously clickable
-- Confirm button should go blue when it's clickable when creating a car
+- Confirm button should go blue when it's clickable when creating a car (fixed)
 - Not sure why they cannot delete rides they aren't part of. Mostly a marketing issue of not understanding groups.
 - Chat should auto-scroll when a new message is sent.
 - Didn't know that chat existed
