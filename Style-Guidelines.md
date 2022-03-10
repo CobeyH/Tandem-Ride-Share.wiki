@@ -13,6 +13,28 @@ Body : 12 pt\
 Small Script : 10pt (ex: text to confirm username is available on registration page)
 
 ### Colours
+ paleBlue: "#C0DAF0",
+  mainBlue: "#77A2CA",
+  medBlue: "#3975AE",
+  darkBlue: "#3D6890",
+  deepBlue: "#082946",
+  lightPeri: "#9394D4",
+  periwinkle: "#6667AB",
+  lightMint: "#DAFFED",
+  mint: "#B5F0D3",
+  green: "#ADFC92",
+  medGreen: "#8CDD70",
+
+**Light Blue**
+![Screen Shot 2022-02-16 at 8 33 32 PM](https://user-images.githubusercontent.com/74685702/154405919-bd49bebb-ae2d-42b8-a158-aa674b8d05f4.png)\
+RGB: 227, 237, 245\
+Hex: E3EDf5
+Uses: Light buttons
+
+**Pale Blue**
+
+RBG: 192, 218, 240
+HEX: C0DAF0
 
 **Main Blue** - Logo Blue\
 ![Screen Shot 2022-02-16 at 8 26 15 PM](https://user-images.githubusercontent.com/74685702/154405204-55a74659-5bd1-4059-8505-e63c60f942da.png)\
