@@ -4,7 +4,7 @@ A new user signs up for an account and wants to create a new group to share with
 Create a public group with a name "Tofino Surfing" that the user can find in the public group search.
 
 ## Scenario 2: Creating a new Ride
-The user now wants to create a ride from their home to Tofino on March 15th, leaving their house at 2pm. They own a Toyota Corolla (5 seats).
+The user now wants to create a ride from their home to Tofino on March 15th, leaving their house at 2pm. They own a Toyota Corolla (5 seats) and are driving their friends.
 ### Preparation
 None
 
