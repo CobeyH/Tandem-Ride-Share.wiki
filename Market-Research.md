@@ -40,8 +40,6 @@ Some drivers that I have talked to who own vehicles were willing to carpool, esp
 
 Interstingly, most drivers' concern was not just safety but also cleanness of the car after carpooling. 
 
-One feature suggestion was a donation system after a ride is complete (just like free tax return softwares asking for donation at the end of tax return process). It seems like people are willing to donate a small amount of money when the ride was smooth & they got the contributions from the passengers.
-
 ## Monetization Scheme Research
 
 ### Cobey's Findings
@@ -55,8 +53,8 @@ Concerns with having one person always being responsible for paying the entirety
 ### Doug's Finding
 Didn't find much interest in extra features like push notifications, however there was interest in a custom theme for a price.
 
-### Jae
-Found people who would be willing to pay for the product. People suggested using donations after successful ride completions. Most people agreed that for small groups, they would not pay more than $5.
+### Jae's Findings
+A donation system after a ride is complete was suggested. Just like free tax return software asking for donation at the end of tax return process, the users might be more willing to donate a small amount of money if the process was satisfying. It seems like people are willing to donate a small amount of money when the ride was smooth & they got the contributions from the passengers. Most people agreed that for small groups(<20 people), they would not pay more than $5 per month. 
 
 ### Samantha
 People were willing to pay for a subscription if the cost was cheap enough (around $1.50). Thought premium features were helpful but doesn't think that traffic was a valuable addition.
