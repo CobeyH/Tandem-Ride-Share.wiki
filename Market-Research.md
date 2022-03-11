@@ -56,7 +56,7 @@ Concerns with having one person always being responsible for paying the entirety
 Didn't find much interest in extra features like push notifications, however there was interest in a custom theme for a price.
 
 ### Jae
-Found people who would be willing to pay for the product. People suggested using donations after successful ride completions. 
+Found people who would be willing to pay for the product. People suggested using donations after successful ride completions. Most people agreed that for small groups, they would not pay more than $5.
 
 ### Samantha
 People were willing to pay for a subscription if the cost was cheap enough (around $1.50). Thought premium features were helpful but doesn't think that traffic was a valuable addition.
