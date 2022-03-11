@@ -56,5 +56,5 @@ Didn't find much interest in extra features like push notifications, however the
 ### Jae's Findings
 A donation system after a ride is complete was suggested. Just like free tax return software asking for donation at the end of tax return process, the users might be more willing to donate a small amount of money if the process was satisfying. It seems like people are willing to donate a small amount of money when the ride was smooth & they got the contributions from the passengers. Most people agreed that for small groups(<20 people), they would not pay more than $5 per month. 
 
-### Samantha
+### Samantha's Findings
 People were willing to pay for a subscription if the cost was cheap enough (around $1.50). Thought premium features were helpful but doesn't think that traffic was a valuable addition.
