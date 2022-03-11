@@ -49,3 +49,12 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - Add a message to the share link, like zoom, with some instructions on how to join the group and who is sending the invitation.
 - Would like to be able to see the list of all the pick ups and detours.
 - Start date on ride not clear. Is it when the ride arrives, is when the driver leaves, is it when the passenger is picked up. Needs to be clarified.
+
+### Doug's Feedback
+- One user was very excited about adding a feature to manage multiple vehicles and coordinate which passengers were in which cars, for example with sports teams. (Added to roadmap)
+- Another user suggested that if multiple-car-rides were added, they would like to be able to specify a meetup point for all cars once all pickups were made.
+- Appreciated the gas calculator but would like more clarity on how it was calculated.
+- User asked if it was possible to create an identical reverse copy of a route, or set it to round trip for fuel calculations.
+- All users found the interface was intuitive for completing the scenarios.
+- It was not clear on the map which icons were pickups, having them numbered by pickup order would be good.
+- One user asked about printable or saveable offline directions.
