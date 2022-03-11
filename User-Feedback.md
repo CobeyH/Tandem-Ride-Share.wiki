@@ -32,3 +32,20 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - When you create a ride as a driver, it isn't clear that you have to add a car first. Maybe display a message letting the user know that they have to do that in order to create a ride? (fixed)
 - Current chat/user list button is not clear that it is a chat button. Maybe a different Icon? (fixed)
 - Drag and drop for destination felt a bit awkward since you have to zoom out/zoom in a lot if you're going outside of the city. It would be nice to have search bar like google maps
+
+### Sam's Feedback
+- Not clear on what is a banner vs. a profile picture. Wording not clear
+- Can't tell is a picture was uploaded or not.
+- Share, setting and chat icons really not clear to what they are. Share could be as obvious as having the link visible on the page. The chat function needs a different icon and could be separated from the members list.
+- Going back to group list not clear. Different wording and an arrow or other identifier that it is clickable.
+- Description character limit a bit short
+- Registration was clear and intuitive.
+- Group list page was fun and clear.
+- Group profile pic was fun, but maybe have an option to choose an icon rather than or in addition to adding a photo.
+- Tell the user that the number of seats in a car includes the driver
+- Map wasn't clear to be how you select start and end points. Changing the icon and the colour of the points would be helpful. Adding a title to the map to say this is where you select points.
+- Would like to be able to have multiple cars per ride. (Discussed for a future milestone as having events with ride groupings)
+- Link was good and easy to copy but using the link to join was not intuitive.
+- Add a message to the share link, like zoom, with some instructions on how to join the group and who is sending the invitation.
+- Would like to be able to see the list of all the pick ups and detours.
+- Start date on ride not clear. Is it when the ride arrives, is when the driver leaves, is it when the passenger is picked up. Needs to be clarified.
