@@ -63,9 +63,13 @@
 * Product page Mockups / implementation
 
 ## Doug
-* Pickup point routing / UX
+* Directions and Route Optimization
 * MapQuest API integration
+* Adding pickup points on Map
+* Joining and Leaving pickup points
+* Prioritizing driver start point
 * Join group preview without login
+* Database security rules
 
 ## Whole Team
 * Personas and scenario
