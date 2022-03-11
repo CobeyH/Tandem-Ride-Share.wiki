@@ -1,3 +1,5 @@
+#Scenarios
+
 ## Scenario 1: Group Creation/ Joining
 A new user signs up for an account and wants to create a new group to share with their friends. They also want to look for a group that organizes rides to Tofino.
 ### Preparation
@@ -12,6 +14,8 @@ None
 The user now wants to join a ride created by a friend. The friend has sent them a link to a group that contains a ride for the Langford bowling alley. They are joining as a passenger, but they want to communicate they are making sandwiches for the trip. They want to ask the group if anybody has any specific allergies so they can plan their sandwich making.
 ### Preparation
 Create a group with a ride to Langford bowling alley. Generate a share-link for the group and give it to the user. Text the user back on the app when they ask for allergies.
+
+#Results
 
 ### Cobey Feedback
 - Didn't figure out how to select point from current location
