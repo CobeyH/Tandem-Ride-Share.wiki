@@ -1,5 +1,7 @@
 # Scenarios
 
+## Milestone 2
+
 ## Scenario 1: Group Creation/ Joining
 A new user signs up for an account and wants to create a new group to share with their friends. They also want to look for a group that organizes rides to Tofino.
 ### Preparation
@@ -58,3 +60,7 @@ Create a group with a ride to Langford bowling alley. Generate a share-link for 
 - All users found the interface was intuitive for completing the scenarios.
 - It was not clear on the map which icons were pickups, having them numbered by pickup order would be good.
 - One user asked about printable or saveable offline directions.
+
+## Milestone 3
+
+Take our survey: [https://forms.gle/ULCVvD3MbBeUnY6z8]
