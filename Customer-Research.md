@@ -62,7 +62,8 @@ People were willing to pay for a subscription if the cost was cheap enough (arou
 # User Testing and Survey Feedback
 ## User Testing
 ### Cobey
-
+From additional user testing I have found a few minor issues that should be addressed. Overall the users really liked the new look of the application, the home button, the ability to leave a group, etc.
+However, they think that the `Group Search` Modal is pretty ugly, and the `Preview Group` modal doesn't show enough information.
 ### Doug
 
 ### Jae
