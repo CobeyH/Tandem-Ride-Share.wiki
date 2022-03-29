@@ -95,7 +95,47 @@ Our next question asked users to suggest their own feature they would like to se
 8. Friends list
 9. A homepage button. (this was implemented)
 
+Next we wanted to determine what parts of Tandem are working well and what needs to be improved. We asked the users what they liked about Tandem and what they found challenging to use.
+What do you like about Tandem?
+1. Clear layout & fun to use!
+2. It is really simple and straight forward. Being able to chat is also a huge plus because most restrict that so you don't just arrange a ride out of the app
+3.Free small group planning
+4.Simple to use because app users don't need to download the app.
+5.The ability to connect with people for activities.
+6.Interesting idea, pretty website
+7.Fairly intuitive creation flow. Gas calculation is very handy!
+8. the interactive map!
+9. simple, unique
+10. Dark mode is a nice touch
+11. E.g. for a sports team, would encourage carpooling and make it easy for people who are less inclined to carpool.
+12. Fun and fresh perspective to look at car pooling
+13. Clean interface, gas breakdown estimate
+14. I love the dark mode. I think the layout and visual aspects of the app are all appealing, and the mapping system for plotting route and adding new pickups works well.
+15. Nice interface; seamless and logical all of the way. I like that the fuel cost is calculated per person and shown on the app. Dark mode is great.
+16. Website loads pretty fast
+17. simplicity of the website
 
+What challenges did you have while using Tandem?
+1. no bike option as a solo or group 'vehicle' 
+2. Creating a ride got stuck when entering a time. Unable to test creating a group (fixed)
+3. It would be better to see how other drivers or passengers get rated so that users can safely share a rider with strangers.
+4. The complete ride button in the ride viewer is slightly confusing. (fixed)
+5. "Many text explanations were unclear;
+- What does start time indicate?" (fixed)
+6. Navigating between features (starting new ride, chat, etc) was a little confusing and I ended up back in the create ride flow (fixed)
+7. There are some confusing parts about the menus, such as knowing whether or not you are actively typing in a text field and some of the fading of the buttons make it seem like an option is not available rather than being the selected option.
+8. Some scrolling interfaces weren't intuitive because of the minimalism. Auto-suggestions of locations doesn't always work when I tried inputting the name of a location (e.g., the Roost Bakery in Sidney) instead of the location's street address, but the street address worked.
+9. I think instead of choosing car type and associating that with the seating and fuel usage, it would be better to have some common car manufacturers(nissan, ,mazda, toyota etc) as well as models to select from, and the seat information comes from that. Maybe i'm just dumb, but I have no idea if my car is subcompact or mid-size. As well, I have absolutely no clue what the fuel usage is like for my car, I just know it's good. I think fuel usage could also be attached to the car type if they can just select make and model from the start. Lastly, after creating a group, I wish the group name button and the create group button were distinctly different, as of right now they are the same size and font which is off putting.
+10. Selecting a time for scheduling a ride was janky, and 12h/24h selection difference would be appreciated. Dark mode doesn't work on the active rides interface. (fixed time and dark theme issues).
+11. little confusing to use. Although the web is simple, it was missing some basic features such as a main menu or a home page that has all the basic options such as settings. Some more pictures would be also appreciated on the website to make the website more vibrant when the user is on the website. (added more pictures, added home button, better settings page).
+
+Next we asked people how much they would be willing to pay for the app. We figure that the app has more value if more people use it (since there are more people to participate in rides), so we wanted to confirm that our business model should not be a subscription model where everybody needs to pay equally.
+![image](https://user-images.githubusercontent.com/32989729/160683560-30c89849-3a64-4196-b3ab-f89c7929dbbd.png)
+The results confirm our hypothesis, so we will continue pursuing a model where people pay what they can.
+
+Our last section asked for some demographic data from the users such as Name, Age, and City they live in. Our privacy agreement prevents us from sharing this data directly, but we can show generalized results. This section was used to determine if our surveyed users were in the target demographic for this application. 
+![image](https://user-images.githubusercontent.com/32989729/160683974-601a3789-9287-4dfd-a8a0-b0b468ea4a88.png)
+All surveyed users were in Western BC, but we will not share exact cities or their names.
 
 
 
