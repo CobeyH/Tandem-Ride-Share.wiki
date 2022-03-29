@@ -80,9 +80,22 @@ The second question provided more context by asking if the user owns a car. The 
 
 The third question was the main focus of the survey. After users tried the app, it asked them to choose which feature would give the best experience improvement. 5 choices were given to the users who assigned them a ranking from favourite to least favourite.
 ![image](https://user-images.githubusercontent.com/32989729/160680624-4a06ad86-a3ad-4480-9ca3-5a32ede15e7f.png)
-A total "score" was calculated for each feature by giving 5 points for every first place vote, 4 points for every second place vote, and so on until 1 point is assigned for least favourite feature. A graph was generated for each features total score.
+A total "score" was calculated for each feature by giving 5 points for every first place vote, 4 points for every second place vote, and so on until 1 point is assigned for least favourite feature. A graph was generated for each feature's total score.
 ![image](https://user-images.githubusercontent.com/32989729/160681209-e7e0fa8e-08bd-4846-a586-bf8b67b7e96e.png)
 Multi-car rides received the highest score so that will be our next major feature.
+
+Our next question asked users to suggest their own feature they would like to see in the app. Since these are one-off ideas we are not going to implement these immediately, but it gives a direction for possible inquiry in the future. Some ideas include the following:
+1. Have the map show my route and the cost of fuel, while I edit the start and end locations
+2. Rating drivers and passengers.
+3. Allow drivers to approve pickup points and say where they are not willing to drive.
+4. Public calendar for people to post their trip dates that others can see 
+5. shotgun feature (call the front seat).
+6. Would like to see a Refuse ride to someone I don’t know feature
+7. I think being able to send out regular reminders would be useful, something that could be preset by the group creator so that people getting picked up could be reminded on a regular basis to be ready to go for that time.
+8. Friends list
+9. A homepage button. (this was implemented)
+
+
 
 
 
