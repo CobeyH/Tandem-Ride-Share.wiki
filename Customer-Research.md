@@ -40,7 +40,7 @@ Some drivers that I have talked to who own vehicles were willing to carpool, esp
 
 Interstingly, most drivers' concern was not just safety but also cleanness of the car after carpooling. 
 
-## Monetization Scheme Research
+# Monetization Scheme Research
 
 ### Cobey's Findings
 Several concerns were raised with a subscription model that everybody has to pay. First, it doesn't allow for organizations to pay the entirety of the cost to run a group (such as a UVic club or a Tofino surf shop). Also, the ownership is put in question when everybody pays equally. For example, who gets to decide which people are accepted to the group? At this point, these questions aren't answered.
@@ -58,3 +58,17 @@ A donation system after a ride is complete was suggested. Just like free tax ret
 
 ### Samantha's Findings
 People were willing to pay for a subscription if the cost was cheap enough (around $1.50). Thought premium features were helpful but doesn't think that traffic was a valuable addition.
+
+# User Testing and Survey Feedback
+## User Testing
+### Cobey
+
+### Doug
+
+### Jae
+
+### Marcus
+
+### Sam
+
+## Survey Results
