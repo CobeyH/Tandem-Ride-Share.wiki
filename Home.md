@@ -1,6 +1,6 @@
 # Welcome to the Tandem wiki!
 
-### Find our live web application and product page [here](ride-tandem.ca)!
+### Find our live web application and product page [here](http://ride-tandem.ca)!
 
 ## Here you can find
 
