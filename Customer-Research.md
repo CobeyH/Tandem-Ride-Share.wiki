@@ -72,3 +72,18 @@ People were willing to pay for a subscription if the cost was cheap enough (arou
 ### Sam
 
 ## Survey Results
+Our first question asked users how often they carpool currently. This question was meant to get a baseline of how familiar people are with the idea of carpooling.
+![image](https://user-images.githubusercontent.com/32989729/160680112-e6c89037-cfd4-4a46-a42c-65e76bb6ebca.png)
+
+The second question provided more context by asking if the user owns a car. The feature requests will probably be different for drivers and passengers so it's important to know what side they are on. 
+![image](https://user-images.githubusercontent.com/32989729/160680404-1b4127ee-8d71-41c0-8eaf-bf4e02c1729d.png)
+
+The third question was the main focus of the survey. After users tried the app, it asked them to choose which feature would give the best experience improvement. 5 choices were given to the users who assigned them a ranking from favourite to least favourite.
+![image](https://user-images.githubusercontent.com/32989729/160680624-4a06ad86-a3ad-4480-9ca3-5a32ede15e7f.png)
+A total "score" was calculated for each feature by giving 5 points for every first place vote, 4 points for every second place vote, and so on until 1 point is assigned for least favourite feature. A graph was generated for each features total score.
+![image](https://user-images.githubusercontent.com/32989729/160681209-e7e0fa8e-08bd-4846-a586-bf8b67b7e96e.png)
+Multi-car rides received the highest score so that will be our next major feature.
+
+
+
+
