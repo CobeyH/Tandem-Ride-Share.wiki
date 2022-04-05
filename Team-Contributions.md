@@ -84,16 +84,20 @@
 * Group List overhaul
 * Dark mode overhaul
 * Re-styling group search
+* Password confirmation rework
 ## Jae
 * Manage car modal
 * "Report a Bug" feature
 * Login and Registration dark mode
+* Gas calculator context
 ## Sam
 * Lots of UX fixes
 * Most of the product style fixes
+* Using icons for group profile picture
 ## Doug
 * Reworking pickup points
 * Custom map markers
+* Estimating arrival times for pickup points
 ## Marcus
 * Stripe Integration
 * Group settings overhaul
