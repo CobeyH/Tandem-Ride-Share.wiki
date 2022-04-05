@@ -76,3 +76,27 @@
 * Interviews with users
 * Presentation slides
 * Bug fixing and styling components
+
+# Milestone 3
+## Cobey
+* User Onboarding Tutorials
+* Converting workflows to wizards
+* Group List overhaul
+* Dark mode overhaul
+* Re-styling group search
+## Jae
+* Manage car modal
+* "Report a Bug" feature
+* Login and Registration dark mode
+## Sam
+* Lots of UX fixes
+* Most of the product style fixes
+## Doug
+* Reworking pickup points
+* Custom map markers
+## Marcus
+* Stripe Integration
+* Group settings overhaul
+* Leaving groups
+## Group wide contributions
+* This milestone everybody contributed to many UX and style fixes. The vast majority of our time was spent fixing every bug and UX issue we could find.
