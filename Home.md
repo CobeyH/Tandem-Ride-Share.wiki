@@ -1,6 +1,7 @@
 # Welcome to the Tandem wiki!
 
 ### Find our live web application and product page [here](http://ride-tandem.ca)!
+Please note that we have texted testing credentials to Alessandra via Slack.
 
 ## Here you can find
 
