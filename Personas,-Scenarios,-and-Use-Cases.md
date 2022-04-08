@@ -55,3 +55,23 @@ Cassandra's Ultimate Frisbee team is holding try outs for new team members and 4
 ## Beta Scenario
 
 Steve wants to help some of his customers get up to the shop for a surfer's meetup event he's holding this weekend. Steve heard from a friend about Tandem and decides to set up a group for the event. Since Steve is new to Tandem and is the most tech savvy, he follows the tutorials to set the group and to get the sharable link to include on the shop's Facebook page. Erin is a regular at Steve's surf shop and loves to attend his events. She sees on the Facebook group the link to the group for the weekend event. Erin is super excited and sends the link to her weekend surf group in Tandem. The whole group wants to attend the event so they join the group Steve created and plan how they are all going to get to Tofino.
+
+# Use Cases
+
+These groups are the target markets and main use cases for the app. The app currently provides basic usage for all groups and our main target market for the MVP and beta is Activity Groups. We plan to implement additional features tailored to each market segment as we continue on with the project.
+
+## Activity Groups
+The main use cases for this segment are creating a group for the activity team, for example a soccer team, creating a ride in this group, using the pick up point route optimization for knowing who to pick up first and using the gas calculator. These features are also the base usage for all market segments. 
+
+## Business Owners
+The main use case for this segment includes the base usage case and a the multi-car event feature that is coming soon. This market segment would use the app to create private or public group for their business to organize events and rides to the event. An example of this segment is our persona Steve the surf shop owner.
+
+## Commuters
+Commuters would use primarily the base usage case as well as public groups to be able to find rides with other commuters that they might not know.
+
+## Elderly People
+
+## Parents
+Parents would use the base usage case to create private groups for getting their kids to and from their activities. 
+
+## Roadtrips
