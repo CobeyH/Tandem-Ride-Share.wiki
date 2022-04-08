@@ -102,5 +102,6 @@
 * Stripe Integration
 * Group settings overhaul
 * Leaving groups
+* Members and chat movement
 ## Group wide contributions
 * This milestone everybody contributed to many UX and style fixes. The vast majority of our time was spent fixing every bug and UX issue we could find.
