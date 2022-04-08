@@ -7,7 +7,7 @@
 ### Business Model
 
 * [Personas and Scenarios](https://github.com/CobeyH/SENG-480A/wiki/Personas-and-Scenarios)
-* [Screenshots](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) of Medium Fidelity Prototype
+* [Medium Fidelity Prototype](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) 
 * [Customer Research](https://github.com/CobeyH/SENG-480A/wiki/Customer-Research)
 * [User feedback](https://github.com/CobeyH/SENG-480A/wiki/User-Feedback)
 
