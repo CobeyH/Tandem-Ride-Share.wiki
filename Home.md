@@ -8,7 +8,7 @@
 
 * [Personas and Scenarios](https://github.com/CobeyH/SENG-480A/wiki/Personas-and-Scenarios)
 * [Medium Fidelity Prototype](https://github.com/CobeyH/SENG-480A/wiki/Medium-Fidelity-Prototype) 
-* [Customer Research](https://github.com/CobeyH/SENG-480A/wiki/Customer-Research)
+* [Customer Research](https://github.com/CobeyH/SENG-480A/wiki/Customer-Research) (Concept and monetization research)
 * [User feedback](https://github.com/CobeyH/SENG-480A/wiki/User-Feedback)
 
 ### Roadmap and Guidelines
