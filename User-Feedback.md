@@ -76,8 +76,10 @@ The second question provided more context by asking if the user owns a car. The 
 
 The third question was the main focus of the survey. After users tried the app, it asked them to choose which feature would give the best experience improvement. 5 choices were given to the users who assigned them a ranking from favourite to least favourite.
 ![image](https://user-images.githubusercontent.com/32989729/160680624-4a06ad86-a3ad-4480-9ca3-5a32ede15e7f.png)
+
 A total "score" was calculated for each feature by giving 5 points for every first place vote, 4 points for every second place vote, and so on until 1 point is assigned for least favourite feature. A graph was generated for each feature's total score.
 ![image](https://user-images.githubusercontent.com/32989729/160681209-e7e0fa8e-08bd-4846-a586-bf8b67b7e96e.png)
+
 Multi-car rides received the highest score so that will be our next major feature.
 
 Our next question asked users to suggest their own feature they would like to see in the app. Since these are one-off ideas we are not going to implement these immediately, but it gives a direction for possible inquiry in the future. Some ideas include the following:
@@ -127,8 +129,10 @@ What challenges did you have while using Tandem?
 
 Next we asked people how much they would be willing to pay for the app. We figure that the app has more value if more people use it (since there are more people to participate in rides), so we wanted to confirm that our business model should not be a subscription model where everybody needs to pay equally.
 ![image](https://user-images.githubusercontent.com/32989729/160683560-30c89849-3a64-4196-b3ab-f89c7929dbbd.png)
+
 The results confirm our hypothesis, so we will continue pursuing a model where people pay what they can.
 
 Our last section asked for some demographic data from the users such as Name, Age, and City they live in. Our privacy agreement prevents us from sharing this data directly, but we can show generalized results. This section was used to determine if our surveyed users were in the target demographic for this application. 
 ![image](https://user-images.githubusercontent.com/32989729/160683974-601a3789-9287-4dfd-a8a0-b0b468ea4a88.png)
+
 All surveyed users were in Western BC, but we will not share exact cities or their names.
