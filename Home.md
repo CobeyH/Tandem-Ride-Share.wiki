@@ -18,6 +18,9 @@
 * Our [Features List](https://github.com/CobeyH/SENG-480A/issues?q=is%3Aopen+is%3Aissue+label%3Afeature)
 * How to [contribute](https://github.com/CobeyH/SENG-480A/wiki/Contribution-Documentation)
 
+### Tech Specs
+* [Database Schema](https://github.com/CobeyH/SENG-480A/wiki/Database-Schema)
+
 ### About Us
 
 * [Team Contributions](https://github.com/CobeyH/SENG-480A/wiki/Team-Contributions)
