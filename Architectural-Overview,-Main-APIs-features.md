@@ -2,7 +2,7 @@
 
 Our project is built using [TypeScript](https://www.typescriptlang.org/) as its main language. It is a strict syntactical superset of JavaScript and adds optional static typing to the language and can prevents potential errors that happen with JavaScript. We used [React.js](https://reactjs.org/) and [Chakra UI](https://chakra-ui.com/) as a component library. React is one of the most popular frontend framework hence there is a lot of materials available. We used Chakra UI as our main UI framework, as they provide easy-to-use, aesthetically pleasing design.
 
-For the backend part, [Firebase](https://firebase.google.com/) and [Node.js](https://nodejs.org/en/). Firebase is a platform developed by Google for creating mobile and web application. We chose this mainly because it makes constant deployment very easy and provides comprehensive documents.
+For the backend part, [Firebase](https://firebase.google.com/) and [Node.js](https://nodejs.org/en/). Firebase is a platform developed by Google for creating mobile and web application. We chose this mainly because it makes constant deployment very easy and provides comprehensive documents. We mainly used Node.js' NPM for our package management.
 
 # Main APIs / Features
 
