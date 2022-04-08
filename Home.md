@@ -15,7 +15,7 @@
 
 * [Style Guidelines](https://github.com/CobeyH/SENG-480A/wiki/Style-Guidelines)
 * Our [Roadmap](https://github.com/CobeyH/SENG-480A/milestones)
-* Our [Features List](https://github.com/CobeyH/SENG-480A/issues?q=is%3Aopen+is%3Aissue+label%3Afeature)
+* Our [Features List](https://github.com/CobeyH/SENG-480A/issues?q=is%3Aissue+label%3Afeature+)
 * How to [contribute](https://github.com/CobeyH/SENG-480A/wiki/Contribution-Documentation)
 
 ### Tech Specs
