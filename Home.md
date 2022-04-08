@@ -20,6 +20,7 @@
 
 ### Tech Specs
 * [Database Schema](https://github.com/CobeyH/SENG-480A/wiki/Database-Schema)
+* [License Information](https://github.com/CobeyH/SENG-480A/wiki/License-Information)
 
 ### About Us
 
