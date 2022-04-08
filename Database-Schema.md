@@ -1,7 +1,7 @@
 * Users
   * id
     * name: The display name of the User
-    * authProvider: Google or Email/Password supported
+    * authProvider: Google, Facebook, or Email/Password supported
     * email: The email address of the User
     * cars: The set of cars the User has added to their profile
       * id
